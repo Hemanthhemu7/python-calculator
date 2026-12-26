@@ -1,5 +1,7 @@
 # Python Calculator
 
+[![CI](https://github.com/Hemanthhemu7/python-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/python-calculator/actions/workflows/ci.yml)
+
 A clean, interactive command-line calculator built with Python 3. It supports core arithmetic operations with input validation, finite-number checks, and division-by-zero protection.
 
 ## Features
@@ -19,6 +21,8 @@ A clean, interactive command-line calculator built with Python 3. It supports co
 
 ```text
 python-calculator/
+├── .github/workflows/ci.yml
+├── tests/test_calculator.py
 ├── calculator.py
 ├── LICENSE
 └── README.md
@@ -30,6 +34,13 @@ python-calculator/
 git clone https://github.com/Hemanthhemu7/python-calculator.git
 cd python-calculator
 python calculator.py
+```
+
+## Run Tests
+
+```bash
+pip install pytest
+python -m pytest -v
 ```
 
 ## Author
